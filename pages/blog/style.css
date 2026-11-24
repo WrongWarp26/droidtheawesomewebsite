@@ -1,0 +1,148 @@
+@font-face {
+    font-family: "readexpro";
+    src: url(fonts/readexpro.ttf) format("truetype");
+    font-weight: 600;
+}
+
+@font-face {
+    font-family: "readexproLighter";
+    src: url(fonts/readexpro.ttf) format("truetype");
+    font-weight: 100;
+}
+
+html {
+    font-family: "readexpro";
+}
+
+body {
+    background-color: black;
+    color: white;
+    margin-left: 30vw;
+}
+
+@media (min-width:600px) {
+    .body {
+        margin-left: 5vw;
+    }
+}
+
+.topBar a:visited {
+    color:black;
+}
+
+.float {
+    float: left;
+}
+
+.iconMain {
+    margin-left: 20px;
+    margin-top: 20px;
+    width: 60px;
+}
+
+.topBar {
+    width: 70%;
+    max-width: 700px;
+}
+
+.rightAlignButtons {
+    text-align: right;
+    float: right;
+    margin-top: 20px;
+}
+
+.postModule {
+    border-color: gray;
+    border-style: solid;
+    border-width: 2px;
+    border-radius: 20px;
+    width: 70%;
+    margin-top: 30px;
+    max-width: 700px;
+}
+
+.postModule:hover {
+    outline-color: white;
+    outline-style: solid;
+    outline-width: 2px;
+    animation-name: hoverOutline;
+    animation-duration: 100ms;
+}
+
+button {
+    width: 60%;
+    outline-color: yellow;
+    outline-width: 2px;
+    outline-style: solid;
+    border-radius: 20px;
+    background-color: black;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+
+.postModule button {
+    margin-left: 20%;
+}
+
+button p {
+    font-size: 25px;
+    color: white;
+    font-family: "readexpro";
+}
+
+button:hover p {
+    text-decoration: underline;
+}
+
+@keyframes hoverOutline {
+  from {outline-width: 0px;}
+  to {outline-width: 2px;}
+}
+
+.postModule:hover h2 {
+    text-decoration: underline;
+}
+
+.postModule p:not(.postDate):not(button p) {
+    margin-left: 20px;
+    font-family: "readexproLighter";
+    font-size: 20px;
+    text-indent: 30px;
+    width: 95%;
+}
+
+.postDate {
+    font-family: "readexproLighter";
+    margin-top: 40px;
+    font-size: 15px;
+    text-align: right;
+    color: gray;
+    margin-right: 30px;
+}
+
+.postModule img {
+    width: 60%;
+    margin-left: 20%;
+    border-radius: 20px;
+    margin-bottom: 10px;
+}
+
+.postModule button img {
+    margin-left: 0px;
+    margin-top: 20px;
+}
+
+.postModule h2 {
+    margin-left: 30px;
+    margin-top: 30px;
+    font-size: 30px;
+    float: left;
+}
+
+footer {
+    font-family: "readexproLighter";
+    margin-top: 50px;
+    margin-bottom: 50px;
+    font-style: italic;
+    color: gray;
+}
